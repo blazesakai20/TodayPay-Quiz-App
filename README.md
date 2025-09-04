@@ -1,13 +1,14 @@
-# Quiz App — New UI
+# Clone the repo
+git clone https://github.com/yourusername/quiz-app-new-ui.git
 
-This project is a redesigned Quiz App (Vite + React + Tailwind).
+# Navigate to project folder
+cd quiz-app-new-ui
 
-## Run
-
-```bash
+# Install dependencies
 npm install
+
+# Run locally
 npm run dev
-```
 
 Open http://localhost:5173
 
